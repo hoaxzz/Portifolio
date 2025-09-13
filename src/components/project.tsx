@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import React from 'react';
 import { FaGithub } from 'react-icons/fa';
 
@@ -21,7 +22,13 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ title, description, icon, gra
   <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
     <div className="h-48 flex items-center justify-center overflow-hidden">
       {image ? (
-        <img src={image} alt={title} className="h-48 w-full object-cover" />
+        <Image
+          src={image}
+          alt={title}
+          width={500}
+          height={300}
+          className="h-48 w-full object-cover"
+        />
       ) : (
         <div className={`${gradient} w-full h-full flex items-center justify-center`}>
           <i className={`${icon} text-white text-4xl`}></i>

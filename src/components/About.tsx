@@ -12,9 +12,8 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 animate-fade-in">
             <p className="text-lg text-gray-600 leading-relaxed">
-              Hello! I'm a graduate of Informatics Engineering with a strong passion for creating innovative web solutions. 
-              I've completed internships and the MSIB Independent Study programs in Front-End and Back-End Web Development, which 
-              helped me develop solid skills in building full-stack applications.
+              {"Hello! I'm a graduate of Informatics Engineering with a strong passion for creating innovative web solutions. I've completed internships and the MSIB Independent Study programs in Front-End and Back-End Web Development, which helped me develop solid skills in building full-stack applications."}
+              
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
               I am particularly interested in AI and cutting-edge technologies, and I enjoy continuously learning to improve my 

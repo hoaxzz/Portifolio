@@ -7,8 +7,7 @@ const ContactSection = () => {
         <h2 className="text-4xl md:text-5xl font-bold mb-4">Get In Touch</h2>
         <div className="w-20 h-1 bg-blue-600 mx-auto mb-8"></div>
         <p className="text-xl text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
-          I'm always interested in new opportunities and exciting projects. 
-          Let's discuss how we can work together!
+          {"I'm always interested in new opportunities and exciting projects. Let's discuss how we can work together!"}
         </p>
 
         {/* Contact buttons */}
